@@ -1,0 +1,226 @@
+﻿/* responsive.css */
+
+/* Additional layout adjustments and mobile-specific styling */
+
+@media (max-width:1200px) {
+  .hero-inner {
+    gap:24px;
+  }
+  .hero {
+    padding:88px 22px 52px;
+  }
+  .section {
+    padding:80px 20px;
+  }
+  .promo-banner {
+    grid-template-columns:repeat(2, minmax(240px, 1fr));
+  }
+  .order-timeline,
+  .affiliate-grid {
+    grid-template-columns:repeat(2, minmax(240px, 1fr));
+  }
+  .product-grid {
+    grid-template-columns:repeat(2, minmax(280px, 1fr));
+  }
+}
+
+@media (max-width:1024px) {
+  .hero-inner,
+  .hero-stats,
+  .about-grid,
+  .promo-banner,
+  .order-timeline,
+  .affiliate-grid,
+  .stats-grid,
+  .testimonials-grid,
+  .faq-grid {
+    grid-template-columns:1fr;
+  }
+  .hero {
+    padding:84px 18px 48px;
+  }
+  .hero h1 {
+    font-size:3.6rem;
+  }
+  .hero p {
+    font-size:1rem;
+  }
+  .section {
+    padding:72px 18px;
+  }
+  .product-grid {
+    grid-template-columns:repeat(2, minmax(240px, 1fr));
+  }
+}
+
+@media (max-width:900px) {
+  .promo-banner,
+  .about-grid,
+  .stats-grid,
+  .testimonials-grid,
+  .faq-grid,
+  .order-timeline,
+  .affiliate-grid {
+    gap:18px;
+  }
+}
+
+@media (max-width:768px) {
+  .navbar {
+    padding:18px 18px;
+  }
+  .nav-links {
+    width:100%;
+    flex-direction:column;
+    gap:14px;
+  }
+  .menu {
+    justify-content:center;
+    width:100%;
+    gap:10px;
+  }
+  .hero {
+    padding:72px 16px 40px;
+  }
+  .hero h1 {
+    font-size:3rem;
+  }
+  .hero p {
+    font-size:.98rem;
+  }
+  .hero-buttons {
+    gap:14px;
+  }
+  .hero-search {
+    width:100%;
+  }
+  .section {
+    padding:64px 16px;
+  }
+  .product-grid {
+    grid-template-columns:repeat(2,minmax(140px,1fr));
+  }
+  .promo-banner,
+  .order-timeline,
+  .affiliate-grid,
+  .about-grid,
+  .stats-grid,
+  .testimonials-grid,
+  .faq-grid {
+    grid-template-columns:1fr;
+  }
+  .promo-card,
+  .timeline-step,
+  .affiliate-card {
+    padding:24px;
+  }
+}
+
+@media (max-width:576px) {
+  .navbar {
+    padding:16px;
+    flex-direction:column;
+    align-items:flex-start;
+    gap:14px;
+  }
+  .nav-links {
+    width:100%;
+    flex-direction:column;
+    gap:12px;
+  }
+  .menu {
+    display:grid;
+    grid-template-columns:1fr;
+    gap:10px;
+    justify-items:start;
+  }
+  .menu a {
+    width:100%;
+  }
+  .cart {
+    width:100%;
+    justify-content:center;
+    display:inline-flex;
+  }
+  .hero {
+    padding:64px 16px 32px;
+  }
+  .hero h1 {
+    font-size:2.6rem;
+  }
+  .hero p {
+    font-size:.95rem;
+  }
+  .hero-buttons {
+    flex-direction:column;
+  }
+  .btn {
+    width:100%;
+  }
+  .section {
+    padding:56px 16px;
+  }
+  .product-grid,
+  .services-section .product-grid {
+    grid-template-columns:1fr;
+  }
+  .promo-card,
+  .timeline-step,
+  .affiliate-card,
+  .service-card,
+  .testimonial-card,
+  .contact-card,
+  .form-card,
+  .summary-card {
+    padding:20px;
+  }
+  .service-card {
+    min-height:auto;
+  }
+  .faq-question,
+  .faq-answer {
+    padding:18px 20px;
+  }
+}
+
+@media (max-width:425px) {
+  .navbar {
+    padding:14px 14px;
+  }
+  .hero {
+    padding:54px 14px 28px;
+  }
+  .hero h1 {
+    font-size:2.4rem;
+  }
+  .hero p {
+    font-size:.92rem;
+  }
+  .section {
+    padding:48px 14px;
+  }
+  .menu {
+    grid-template-columns:1fr;
+  }
+}
+
+@media (max-width:375px) {
+  .hero {
+    padding:48px 12px 24px;
+  }
+  .hero h1 {
+    font-size:2rem;
+  }
+  .section {
+    padding:40px 12px;
+  }
+  .promo-card,
+  .service-card,
+  .testimonial-card,
+  .contact-card,
+  .form-card,
+  .summary-card,
+  .affiliate-card {
+    padding:16px;
+  }
+}
