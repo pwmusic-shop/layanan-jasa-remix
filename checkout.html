@@ -1,0 +1,92 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout | PW MUSIC</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body class="checkout-page">
+  <div id="page-loader" class="page-loader">
+    <div class="loader-inner">
+      <span class="loader-logo">PW MUSIC</span>
+      <div class="loader-ring"></div>
+      <p>Loading...</p>
+    </div>
+  </div>
+  <div id="page-content" class="page-content">
+<header>
+  <nav class="navbar">
+    <a href="index.html" class="logo"><i class="fa-solid fa-music"></i>PW MUSIC</a>
+    <ul class="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#services">Jasa</a></li>
+      <li><a href="cart.html">Keranjang</a></li>
+      <li><a href="index.html#contact">Kontak</a></li>
+      <li><a href="cart.html" class="cart"><i class="fa-solid fa-cart-shopping"></i>Keranjang <span id="cart-count">0</span></a></li>
+    </ul>
+  </nav>
+</header>
+<main class="checkout-main">
+  <section class="page-header">
+    <div>
+      <h1>Checkout</h1>
+      <p>Lengkapi detail Anda dan pilih metode pembayaran untuk mengirim pesanan ke WhatsApp.</p>
+    </div>
+  </section>
+  <section class="checkout-content">
+    <form id="checkout-form" class="checkout-form">
+      <div class="form-card">
+        <h2>Detail Pemesan</h2>
+        <label>Nama Pemesan<span>*</span></label>
+        <input type="text" id="customer-name" placeholder="Nama Anda" required>
+        <label>Nomor WhatsApp<span>*</span></label>
+        <input type="tel" id="customer-phone" placeholder="08xxxxxxxxxx" required>
+        <label>Catatan</label>
+        <textarea id="customer-note" rows="4" placeholder="Contoh: Sesuaikan dengan bass, tempo, atau referensi lagu"></textarea>
+      </div>
+      <div class="form-card">
+        <h2>Metode Pembayaran</h2>
+        <div class="payment-grid">
+          <label class="payment-option"><input type="radio" name="payment" value="BRI" checked>BRI</label>
+          <label class="payment-option"><input type="radio" name="payment" value="BCA">BCA</label>
+          <label class="payment-option"><input type="radio" name="payment" value="DANA">DANA</label>
+        </div>
+        <div class="payment-info" id="payment-info"></div>
+      </div>
+      <div class="form-card order-preview">
+        <h2>Ringkasan Pesanan</h2>
+        <div id="checkout-list"></div>
+        <div class="line"></div>
+        <div class="summary-detail"><span>Subtotal</span><span id="checkout-subtotal">Rp0</span></div>
+        <div class="summary-detail"><span>Diskon</span><span id="checkout-discount">Rp0</span></div>
+        <div class="summary-detail total"><span>Total Bayar</span><span id="checkout-total">Rp0</span></div>
+        <button type="submit" class="btn btn-full"><i class="fa-brands fa-whatsapp"></i> Checkout via WhatsApp</button>
+      </div>
+    </form>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="footer-brand">
+    <a href="index.html" class="logo"><i class="fa-solid fa-music"></i>PW MUSIC</a>
+    <p>Copyright © 2026 PW MUSIC</p>
+  </div>
+</footer>
+<script src="js/checkout.js"></script>
+<script>
+  window.addEventListener('load', () => {
+    const loader = document.getElementById('page-loader');
+    const content = document.getElementById('page-content');
+    if (loader && content) {
+      loader.classList.add('hide');
+      setTimeout(() => {
+        loader.style.display = 'none';
+        content.classList.add('loaded');
+      }, 600);
+    }
+  });
+</script>
+</body>
+</html>
