@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="theme-color" content="#ee4d2d">
+<title>PW MUSIC — Jasa Remix Profesional</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="topbar">🔥 PROMO BULAN INI — Diskon hingga <b>25%</b> untuk member PW MUSIC <span>•</span> 🎧 Produksi Musik Profesional</div>
+
+<header class="header">
+  <div class="head-inner">
+    <a class="brand" href="#home"><div class="brand-icon">♫</div><div><strong>PW <em>MUSIC</em></strong><small>PROFESSIONAL MUSIC PRODUCER</small></div></a>
+    <div class="search-wrap">
+      <input id="searchInput" placeholder="Cari jasa remix, style, atau genre..." autocomplete="off">
+      <button id="searchBtn" aria-label="Cari">⌕</button>
+      <div id="suggestions" class="suggestions"></div>
+    </div>
+    <div class="header-actions">
+      <button class="icon-btn" id="wishlistBtn" title="Favorit">♡<span id="wishCount">0</span></button>
+      <button class="icon-btn cart-btn" id="cartBtn" title="Keranjang">🛒<span id="cartCount">0</span></button>
+    </div>
+  </div>
+</header>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="#home">Beranda</a><a href="#produk">Jasa Remix</a><a href="#flash">Flash Sale</a><a href="#kategori">Kategori</a><a href="#cara">Cara Order</a>
+    <span class="nav-info">📍 Tabanan, Bali</span>
+  </div>
+</nav>
+
+<main id="home">
+<section class="hero">
+  <div class="hero-content">
+    <div class="hero-copy">
+      <span class="pill">#1 JASA REMIX PILIHAN</span>
+      <h1>JASA REMIX<br><em>PROFESIONAL</em></h1>
+      <p>Ubah lagu Anda menjadi remix yang lebih fresh, modern, dan sesuai style pilihan. Proses mudah, hasil berkualitas, revisi terarah.</p>
+      <div class="hero-buttons"><a class="primary" href="#produk">Lihat Semua Jasa</a><button class="secondary" id="heroWA">Konsultasi WhatsApp</button></div>
+      <div class="hero-stats"><div><b>20+</b><span>Style Remix</span></div><div><b>Fast</b><span>Respon</span></div><div><b>Revisi</b><span>Sesuai Ketentuan</span></div></div>
+    </div>
+    <div class="hero-card">
+      <div class="record"></div>
+      <div class="wave">▂▃▅▇▅▃▂▃▆█▆▃▂</div>
+      <b>PW MUSIC</b><span>WE CREATE SOUND YOU IMAGINE</span>
+      <div class="badge">★ 4.9/5</div>
+    </div>
+  </div>
+</section>
+
+<section id="kategori" class="section categories">
+  <div class="section-title"><div><span>KATEGORI</span><h2>Pilih Style Remix Favorit</h2></div></div>
+  <div class="category-grid" id="categoryGrid"></div>
+</section>
+
+<section id="flash" class="section flash">
+  <div class="flash-head"><div><span>⚡ FLASH SALE</span><h2>Promo Terbatas Hari Ini</h2></div><div class="countdown"><small>BERAKHIR DALAM</small><b id="countdown">00 : 00 : 00</b></div></div>
+  <div id="flashGrid" class="product-grid"></div>
+</section>
+
+<section class="section trust">
+  <div>🎵<b>PROFESIONAL</b><span>Dikerjakan dengan standar produksi musik</span></div>
+  <div>✓<b>KUALITAS</b><span>Audio siap digunakan sesuai kebutuhan</span></div>
+  <div>⚡<b>CEPAT</b><span>Komunikasi dan proses yang responsif</span></div>
+  <div>★<b>TERPERCAYA</b><span>Pesan langsung melalui WhatsApp resmi</span></div>
+</section>
+
+<section id="produk" class="section products">
+  <div class="section-title product-head">
+    <div><span>LAYANAN KAMI</span><h2>Semua Jasa Remix</h2><p>Temukan style yang paling sesuai dengan kebutuhan musik Anda.</p></div>
+    <div class="filter-row"><select id="sortSelect"><option value="popular">Terpopuler</option><option value="low">Harga Terendah</option><option value="high">Harga Tertinggi</option><option value="name">Nama A-Z</option></select></div>
+  </div>
+  <div class="chips" id="chips"></div>
+  <div class="product-layout">
+    <aside class="filter-box">
+      <h3>Filter Harga</h3><small class="filter-note">Mulai dari Rp30.000</small>
+      <label>Harga maksimal <b id="priceLabel">Rp500.000</b></label>
+      <input type="range" min="30000" max="500000" step="10000" value="500000" id="priceRange">
+      <button id="resetFilter">Reset Filter</button>
+      <div class="benefits"><b>✓ Pesan mudah</b><b>✓ Konsultasi via WhatsApp</b><b>✓ Catatan request diterima</b></div>
+    </aside>
+    <div><div id="productGrid" class="product-grid"></div><div id="emptyState" class="empty hidden">Tidak ada jasa yang ditemukan.</div></div>
+  </div>
+</section>
+
+<section id="cara" class="section how">
+  <div class="section-title"><div><span>CARA ORDER</span><h2>Pesan Jasa Remix dengan Mudah</h2></div></div>
+  <div class="steps"><div><i>1</i><b>Pilih Jasa</b><p>Pilih style remix yang Anda inginkan.</p></div><div><i>2</i><b>Masukkan Keranjang</b><p>Tambahkan satu atau beberapa layanan.</p></div><div><i>3</i><b>Isi Detail</b><p>Masukkan lagu, referensi, dan request.</p></div><div><i>4</i><b>Kirim ke WhatsApp</b><p>Pesanan otomatis disusun untuk dikirim.</p></div></div>
+</section>
+</main>
+
+<footer><div><b>PW <em>MUSIC</em></b><p>Professional Music Producer</p></div><div><b>JASA</b><a href="#produk">Jasa Remix</a><a href="#flash">Promo</a></div><div><b>HUBUNGI KAMI</b><a id="footerWA" href="#">WhatsApp: +62895368416228</a><span>Tabanan, Bali</span></div></footer>
+
+<!-- Cart drawer -->
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="cartDrawer">
+  <div class="drawer-head"><h2>🛒 Keranjang Saya</h2><button class="close" data-close>×</button></div>
+  <div id="cartItems"></div>
+  <div class="voucher"><input id="voucherInput" placeholder="Kode voucher (PW25)"><button id="applyVoucher">Pakai</button></div>
+  <div class="summary"><div><span>Subtotal</span><b id="subtotal">Rp0</b></div><div id="discountRow" class="hidden"><span>Diskon</span><b id="discount">-Rp0</b></div><div class="total"><span>Total</span><b id="total">Rp0</b></div></div>
+  <button class="checkout-btn" id="checkoutBtn">Lanjut ke Checkout</button>
+</aside>
+
+<!-- Modal -->
+<div class="modal" id="modal"><div class="modal-box"><button class="modal-close" data-modal-close>×</button><div id="modalContent"></div></div></div>
+
+<!-- Mobile nav -->
+<nav class="mobile-nav"><a href="#home">⌂<span>Beranda</span></a><a href="#kategori">▦<span>Kategori</span></a><button id="mobileWish">♡<span>Favorit</span></button><button id="mobileCart">🛒<span>Keranjang</span></button></nav>
+<script src="script.js"></script>
+</body>
+</html>
