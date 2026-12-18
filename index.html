@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="theme-color" content="#17191D">
+<meta name="description" content="PW MUSIC — jasa remix, mastering audio, dan produksi musik profesional. Pilih layanan, simak detail, lalu pesan dengan mudah.">
+<meta name="color-scheme" content="dark">
+<title>PW MUSIC — Jasa Remix Profesional</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body class="intro-active">
+<audio id="pwBackgroundMusic" src="assets/pw-music-background.mp3" preload="auto" loop playsinline></audio>
+<div class="welcome-intro" id="welcomeIntro" aria-label="Selamat datang di PW MUSIC"><div class="intro-glow"></div><div class="intro-content"><div class="intro-topline"><span></span> PREMIUM AUDIO EXPERIENCE <span></span></div><img src="assets/pw-music-logo.webp" alt="Logo PW MUSIC"><div class="intro-eyebrow">WELCOME TO THE SOUND</div><h1>PW <span>MUSIC</span></h1><p>Where every beat has its own identity.<br>Rasakan pengalaman produksi musik yang lebih berkarakter.</p><button id="enterWebsite" type="button">EXPLORE WEBSITE <span>↗</span></button><small>REMIX&nbsp; • &nbsp;MIXING&nbsp; • &nbsp;MASTERING&nbsp; • &nbsp;PRODUCTION</small></div><div class="intro-equalizer"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="intro-corner intro-corner-left"></div><div class="intro-corner intro-corner-right"></div></div>
+<a class="skip-link" href="#produk">Lewati ke katalog jasa</a>
+<div class="topbar" role="note"><span class="topbar-message" id="topbarMessage">✦ PW MUSIC STUDIO — Sound lebih hidup, karakter lebih kuat.</span></div>
+
+<header class="header">
+  <div class="head-inner">
+    <a class="brand" href="#home"><img class="brand-logo" src="assets/pw-music-logo.webp" alt="Logo resmi PW MUSIC"><span><strong>PW <em>MUSIC</em></strong><small>PROFESSIONAL MUSIC PRODUCER</small></span></a>
+    <div class="search-wrap" role="search">
+      <input id="searchInput" type="search" aria-label="Cari layanan" placeholder="Cari jasa remix, style, atau genre..." autocomplete="off">
+      <button id="searchBtn" aria-label="Jalankan pencarian">⌕</button>
+      <div id="suggestions" class="suggestions"></div>
+    </div>
+    <div class="header-actions">
+      <button class="icon-btn" id="wishlistBtn" title="Favorit">♡<span id="wishCount">0</span></button>
+      <button class="icon-btn cart-btn" id="cartBtn" title="Keranjang">🛒<span id="cartCount">0</span></button>
+    </div>
+  </div>
+</header>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="#home">Beranda</a><a href="#produk">Jasa Remix</a><a href="#custom">Jasa Custom</a><a href="#spin">Spin Gratis</a><a href="#flash">Flash Sale</a><a href="#kategori">Kategori</a><a href="#portfolio">Portofolio</a><a href="#preview">Preview</a><a href="#reviews">Review</a><a href="#cara">Cara Order</a>
+    <span class="nav-info">📍 Tabanan, Bali</span>
+  </div>
+</nav>
+
+<main id="home">
+<section class="hero">
+  <div class="hero-content">
+    <div class="hero-copy">
+      <span class="pill">#1 JASA REMIX PILIHAN</span>
+      <h1>JASA REMIX<br><em>PROFESIONAL</em></h1>
+      <p>Ubah lagu Anda menjadi remix yang lebih fresh, modern, dan sesuai style pilihan. Proses mudah, hasil berkualitas, revisi terarah.</p>
+      <div class="hero-buttons"><a class="primary" href="#produk">Lihat Semua Jasa</a><button class="secondary" id="heroWA">Konsultasi WhatsApp</button></div>
+      <div class="hero-stats"><div><b>70+</b><span>Pilihan Style</span></div><div><b>Fast</b><span>Respon</span></div><div><b>Revisi</b><span>Sesuai Ketentuan</span></div></div>
+    </div>
+    <div class="hero-card">
+      <div class="wave">▂▃▅▇▅▃▂▃▆█▆▃▂</div>
+      <div class="hero-card-brand"><b>PW MUSIC</b><span>REMIX • PRODUCTION • STUDIO</span></div>
+      <div class="badge">★ 4.9/5</div>
+    </div>
+  </div>
+</section>
+
+<section class="studio-showcase" aria-label="Studio musik PW MUSIC">
+  <div class="studio-slider" id="studioSlider">
+    <article class="studio-slide active" style="--slide-image:url('assets/studio-control.webp')">
+      <div class="studio-slide-copy"><span class="studio-kicker">PW MUSIC PRODUCTION ROOM</span><h2>Rasakan Detail di Setiap Beat</h2><p>Remix, sound design, dan sentuhan produksi yang membuat musik Anda lebih berkarakter.</p><a href="#produk" class="studio-cta">Jelajahi Layanan <b>↗</b></a></div>
+      <span class="slide-index">01 <i>/ 03</i></span>
+    </article>
+    <article class="studio-slide" style="--slide-image:url('https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=1800&q=85')">
+      <div class="studio-slide-copy"><span class="studio-kicker">MIXING • MASTERING • REMIX</span><h2>Suara Lebih Bersih, Beat Lebih Berisi</h2><p>Bangun karakter audio yang nyaman didengar di headphone, speaker, maupun konten digital.</p><a href="#produk" class="studio-cta">Lihat Paket Produksi <b>↗</b></a></div>
+      <span class="slide-index">02 <i>/ 03</i></span>
+    </article>
+    <article class="studio-slide" style="--slide-image:url('https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=1800&q=85')">
+      <div class="studio-slide-copy"><span class="studio-kicker">YOUR IDEA, OUR SOUND</span><h2>Wujudkan Remix dengan Gaya Anda</h2><p>Pilih referensi, ceritakan konsep, dan konsultasikan kebutuhan musik langsung bersama PW MUSIC.</p><a href="#cara" class="studio-cta">Cara Pemesanan <b>↗</b></a></div>
+      <span class="slide-index">03 <i>/ 03</i></span>
+    </article>
+    <button class="studio-arrow prev" type="button" aria-label="Slide sebelumnya" id="studioPrev">‹</button><button class="studio-arrow next" type="button" aria-label="Slide berikutnya" id="studioNext">›</button>
+    <div class="studio-dots" id="studioDots"><button class="active" aria-label="Slide 1"></button><button aria-label="Slide 2"></button><button aria-label="Slide 3"></button></div>
+  </div>
+</section>
+
+<section id="kategori" class="section categories">
+  <div class="section-title"><div><span>KATEGORI</span><h2>Pilih Style Remix Favorit</h2></div></div>
+  <div class="category-grid" id="categoryGrid"></div>
+</section>
+
+<section id="flash" class="section flash">
+  <div class="flash-head"><div><span>✦ PILIHAN UNGGULAN</span><h2>Paket & Layanan Pilihan</h2></div><p class="feature-note">Temukan layanan yang cocok untuk kebutuhan musik Anda.</p></div>
+  <div id="flashGrid" class="product-grid"></div>
+</section>
+
+<section class="section trust">
+  <div>🎵<b>PROFESIONAL</b><span>Dikerjakan dengan standar produksi musik</span></div>
+  <div>✓<b>KUALITAS</b><span>Audio siap digunakan sesuai kebutuhan</span></div>
+  <div>⚡<b>CEPAT</b><span>Komunikasi dan proses yang responsif</span></div>
+  <div>★<b>TERPERCAYA</b><span>Pesan langsung melalui WhatsApp resmi</span></div>
+</section>
+
+<section id="produk" class="section products">
+  <div class="section-title product-head">
+    <div><span>LAYANAN KAMI</span><h2>Semua Layanan PW MUSIC</h2><p>Jelajahi seluruh katalog jasa remix, style, genre, AVE Player, dan mastering. Deskripsi dan harga ditampilkan langsung pada setiap layanan.</p></div>
+    <div class="filter-row"><select id="sortSelect"><option value="popular">Terpopuler</option><option value="low">Harga Terendah</option><option value="high">Harga Tertinggi</option><option value="name">Nama A-Z</option></select></div>
+  </div>
+  <div class="chips" id="chips"></div>
+  <div class="product-layout">
+    <aside class="filter-box">
+      <h3>Filter Harga</h3><small class="filter-note">Jasa remix mulai Rp30.000</small>
+      <label>Harga maksimal <b id="priceLabel">Rp1.000.000</b></label>
+      <input type="range" min="30000" max="1000000" step="10000" value="1000000" id="priceRange">
+      <button id="resetFilter">Reset Filter</button>
+      <div class="benefits"><b>✓ Pesan mudah</b><b>✓ Konsultasi via WhatsApp</b><b>✓ Catatan request diterima</b></div>
+    </aside>
+    <div><div id="productGrid" class="product-grid"></div><div id="emptyState" class="empty hidden"><strong>Belum ada layanan yang cocok.</strong><p>Coba kata kunci lain atau reset filter untuk melihat semua layanan.</p><button type="button" id="clearSearch">Tampilkan semua layanan</button></div></div>
+  </div>
+</section>
+
+<section id="portfolio" class="section portfolio-section">
+  <div class="section-title portfolio-heading">
+    <div><span>HASIL KARYA KAMI</span><h2>Video Portofolio PW MUSIC</h2><p>Lihat cuplikan karya dan hasil produksi remix dari akun TikTok resmi kami.</p></div>
+    <div class="social-follow"><a class="portfolio-follow" href="https://www.youtube.com/channel/UCV6OvC52oHdo8K2syRwlzvQ" target="_blank" rel="noopener" aria-label="YouTube PW MUSIC">▶ YouTube</a><a class="portfolio-follow" href="https://www.tiktok.com/@djpwrimexs_" target="_blank" rel="noopener" aria-label="TikTok DJ PW Rimexs">♪ TikTok @djpwrimexs_</a></div>
+  </div>
+  <div class="portfolio-frame">
+    <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@djpwrimexs_" data-unique-id="djpwrimexs_" data-embed-type="creator" style="max-width:780px; min-width:288px;">
+      <section><a target="_blank" rel="noopener" href="https://www.tiktok.com/@djpwrimexs_">@djpwrimexs_</a></section>
+    </blockquote>
+  </div>
+  <p class="portfolio-note">Video ditampilkan melalui fitur embed resmi TikTok. Jika galeri tidak muncul, kunjungi akun TikTok PW MUSIC melalui tombol di atas.</p>
+</section>
+<script async src="https://www.tiktok.com/embed.js"></script>
+<section id="preview" class="section preview-section">
+ <div class="section-title"><div><span>DENGARKAN KARYA</span><h2>Audio & Video Preview</h2><p>Putar contoh remix dari galeri TikTok PW MUSIC. Pilih video untuk mendengarkan langsung.</p></div></div>
+ <div class="preview-panel"><div class="preview-icon">♫</div><div><b>PW MUSIC — TikTok Creator</b><p>Konten diputar melalui embed resmi TikTok. Audio tidak diputar otomatis.</p><a href="https://www.tiktok.com/@djpwrimexs_" target="_blank" rel="noopener">Buka galeri TikTok ↗</a></div></div>
+ <div class="preview-embed"><blockquote class="tiktok-embed" cite="https://www.tiktok.com/@djpwrimexs_" data-unique-id="djpwrimexs_" data-embed-type="creator" style="max-width:780px;min-width:288px"><section><a target="_blank" rel="noopener" href="https://www.tiktok.com/@djpwrimexs_">@djpwrimexs_</a></section></blockquote></div>
+</section>
+
+<section id="custom" class="section custom-project-section">
+ <div class="section-title"><div><span>PROJECT SESUAI ANGGARAN</span><h2>Jasa Custom Project</h2><p>Punya konsep sendiri? Tentukan anggaran dan ceritakan rencana project Anda. Tim PW MUSIC akan membahas ruang lingkup dan penawaran melalui WhatsApp.</p></div></div>
+ <div class="custom-project-card"><div class="custom-project-copy"><span class="custom-tag">FLEXIBLE BUDGET</span><h3>Ide musik Anda, anggaran Anda.</h3><p>Isi kebutuhan project, kisaran budget, deadline, dan detail hasil yang diharapkan. Harga final dikonfirmasi setelah konsultasi.</p><ul><li>Remix / rework lagu</li><li>Mixing & mastering</li><li>Sound design / intro / jingle</li><li>Project musik custom lainnya</li></ul></div>
+ <form id="customProjectForm" class="checkout-form custom-project-form">
+  <div class="form-grid"><div><label>Nama *</label><input name="name" required placeholder="Nama Anda"></div><div><label>Nomor WhatsApp *</label><input name="phone" type="tel" required placeholder="08xxxxxxxxxx"></div>
+  <div class="full"><label>Jenis project *</label><select name="type" required><option value="">Pilih kebutuhan</option><option>Custom Remix / Rework</option><option>Mixing & Mastering</option><option>Sound Design / Intro / Jingle</option><option>Produksi Musik dari Nol</option><option>Project Musik Lainnya</option></select></div>
+  <div><label>Anggaran (Rp) *</label><input name="budget" type="number" min="10000" step="10000" required placeholder="Contoh: 150000"></div><div><label>Deadline</label><select name="deadline"><option>Fleksibel</option><option>1–3 hari</option><option>4–7 hari</option><option>1–2 minggu</option><option>Diskusikan dahulu</option></select></div>
+  <div class="full"><label>Deskripsi rencana pengerjaan project *</label><textarea name="brief" required minlength="15" placeholder="Ceritakan ide, konsep, genre/style, referensi lagu, bagian yang ingin dibuat, format hasil, dan target project..."></textarea></div>
+  <div class="full"><label>Link referensi / file (opsional)</label><input name="reference" type="url" placeholder="https://..."></div></div>
+  <p class="custom-disclaimer">Anggaran adalah estimasi dari pelanggan, bukan harga final otomatis. Detail, ruang lingkup, dan biaya akan dikonfirmasi melalui WhatsApp.</p>
+  <button class="big-add" type="submit">Kirim Brief Custom ke WhatsApp</button>
+ </form></div>
+</section>
+<section id="spin" class="section spin-section">
+ <div class="spin-promo-card"><div class="spin-copy"><span class="custom-tag">PROMO SPESIAL PW MUSIC</span><h2>Putar & Menangkan <em>Diskon!</em></h2><p>Spin gratis untuk mendapatkan style remix secara acak dengan harga spesial. Kesempatan promo disimpan pada perangkat Anda.</p><div class="spin-perks"><span>✦ Diskon 10%</span><span>✦ Diskon hingga 20%</span><span>✦ Style random</span></div></div>
+ <div class="spin-game"><div class="spin-pointer">▼</div><div class="spin-wheel" id="spinWheel" aria-label="Roda promo PW MUSIC"><div class="spin-wheel-center">PW<br><small>SPIN</small></div></div><button type="button" id="spinButton" class="spin-button">PUTAR GRATIS</button><p id="spinStatus" class="spin-status" aria-live="polite">Tekan tombol untuk mencoba keberuntunganmu.</p><div id="spinResult" class="spin-result" hidden></div></div></div>
+</section>
+
+<section id="reviews" class="section reviews-section"><div class="section-title"><div><span>ULASAN PELANGGAN</span><h2>Cerita dari Pelanggan</h2><p>Review terverifikasi dari pelanggan akan tampil setelah disetujui admin.</p></div></div><div id="reviewList" class="review-grid"></div></section>
+
+<section id="cara" class="section how">
+  <div class="section-title"><div><span>CARA ORDER</span><h2>Pesan Jasa Remix dengan Mudah</h2></div></div>
+  <div class="steps"><div><i>1</i><b>Pilih Jasa</b><p>Pilih style remix yang Anda inginkan.</p></div><div><i>2</i><b>Masukkan Keranjang</b><p>Tambahkan satu atau beberapa layanan.</p></div><div><i>3</i><b>Isi Detail</b><p>Masukkan lagu, referensi, dan request.</p></div><div><i>4</i><b>Checkout WhatsApp</b><p>Pesanan dan detail pembayaran langsung dikirim ke WhatsApp PW MUSIC.</p></div></div>
+</section>
+</main>
+
+<footer><div><b>PW <em>MUSIC</em></b><p>Professional Music Producer</p></div><div><b>JASA</b><a href="#produk">Jasa Remix</a><a href="#flash">Promo</a><a href="#custom">Jasa Custom</a><a href="#spin">Spin Gratis</a><a href="#preview">Audio Preview</a><a href="#reviews">Review</a></div><div><b>HUBUNGI KAMI</b><a id="footerWA" href="#">WhatsApp: +62895368416228</a><span>Tabanan, Bali</span></div><div class="footer-social"><b>IKUTI KAMI</b><a href="https://www.youtube.com/channel/UCV6OvC52oHdo8K2syRwlzvQ" target="_blank" rel="noopener">▶ YouTube PW MUSIC ↗</a><a href="https://www.tiktok.com/@djpwrimexs_" target="_blank" rel="noopener">♪ TikTok @djpwrimexs_ ↗</a></div></footer>
+
+<!-- Cart drawer -->
+<div class="overlay" id="overlay" aria-hidden="true"></div>
+<aside class="drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-label="Keranjang belanja">
+  <div class="drawer-head"><h2>🛒 Keranjang Saya</h2><button class="close" data-close>×</button></div>
+  <div id="cartItems"></div>
+  <div class="voucher"><input id="voucherInput" placeholder="Kode voucher (PW25)"><button id="applyVoucher">Pakai</button></div>
+  <div class="summary"><div><span>Subtotal</span><b id="subtotal">Rp0</b></div><div id="discountRow" class="hidden"><span>Diskon</span><b id="discount">-Rp0</b></div><div class="total"><span>Total</span><b id="total">Rp0</b></div></div>
+  <button class="checkout-btn" id="checkoutBtn">Lanjut ke Checkout</button>
+</aside>
+
+<!-- Modal -->
+<div class="modal" id="modal" aria-hidden="true"><div class="modal-box" role="dialog" aria-modal="true" aria-label="Detail layanan"><button class="modal-close" data-modal-close>×</button><div id="modalContent"></div></div></div>
+
+<!-- Mobile nav -->
+<nav class="mobile-nav" aria-label="Navigasi utama mobile"><a href="#home">⌂<span>Beranda</span></a><a href="#kategori">▦<span>Kategori</span></a><button id="mobileWish">♡<span>Favorit</span></button><button id="mobileCart">🛒<span>Keranjang</span></button></nav>
+<button class="back-to-top" id="backToTop" type="button" aria-label="Kembali ke atas">↑</button>
+<script src="script.js"></script>
+<script>
+(()=> {
+ const intro=document.getElementById('welcomeIntro');
+ const enter=document.getElementById('enterWebsite');
+ const music=document.getElementById('pwBackgroundMusic');
+ if(!intro||!enter||!music)return;
+ let musicStarted=false;
+ const startMusic=()=>{
+   if(musicStarted)return;
+   const promise=music.play();
+   if(promise&&typeof promise.then==='function'){
+     promise.then(()=>{musicStarted=true;}).catch(()=>{});
+   } else {musicStarted=true;}
+ };
+ const dismiss=()=>{
+   startMusic();
+   intro.classList.add('intro-exit');
+   document.body.classList.remove('intro-active');
+   try{sessionStorage.setItem('pw_intro_seen','1')}catch(e){}
+   setTimeout(()=>intro.remove(),900);
+ };
+ enter.addEventListener('click',dismiss);
+ // Coba putar otomatis. Jika browser memblokir audio bersuara,
+ // mulai pada interaksi pertama pengunjung.
+ startMusic();
+ const resumeOnFirstInteraction=()=>{
+   if(!musicStarted)startMusic();
+   if(musicStarted){
+     window.removeEventListener('pointerdown',resumeOnFirstInteraction,true);
+     window.removeEventListener('keydown',resumeOnFirstInteraction,true);
+     window.removeEventListener('touchstart',resumeOnFirstInteraction,true);
+   }
+ };
+ window.addEventListener('pointerdown',resumeOnFirstInteraction,true);
+ window.addEventListener('keydown',resumeOnFirstInteraction,true);
+ window.addEventListener('touchstart',resumeOnFirstInteraction,true);
+ try{if(sessionStorage.getItem('pw_intro_seen')==='1')dismiss()}catch(e){}
+ const targets=document.querySelectorAll('main section,.section-title,.product-card,.studio-slide,.custom-project-card,.review-card,.how>div,footer .foot-col');
+ targets.forEach(el=>el.classList.add('scroll-reveal'));
+ if('IntersectionObserver'in window){
+   const io=new IntersectionObserver(entries=>entries.forEach(entry=>{
+     if(entry.isIntersecting){entry.target.classList.add('is-visible');io.unobserve(entry.target)}
+   }),{threshold:.08,rootMargin:'0px 0px -35px 0px'});
+   targets.forEach(el=>io.observe(el));
+ }else targets.forEach(el=>el.classList.add('is-visible'));
+})();
+</script>
+</body>
+</html>

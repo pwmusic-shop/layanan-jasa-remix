@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PW MUSIC — Pembuat Nota</title><style>
+:root{--gold:#f5c542;--bg:#0c0c0f;--panel:#18181d;--muted:#aaa}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f7f7f7;font:15px Arial,sans-serif;padding:22px}.wrap{max-width:980px;margin:auto}.head{text-align:center;margin-bottom:22px}.head h1{color:var(--gold);margin:0;font-size:32px}.layout{display:grid;grid-template-columns:1fr 1fr;gap:20px}.panel{background:var(--panel);border:1px solid #333;border-radius:14px;padding:20px}.panel h2{margin-top:0;color:var(--gold)}label{display:block;font-size:13px;color:#ddd;margin:12px 0 6px}input,select,textarea{width:100%;padding:11px;border:1px solid #444;background:#101014;color:white;border-radius:8px}button{border:0;border-radius:9px;padding:12px 14px;font-weight:bold;cursor:pointer;margin:8px 5px 0 0}.primary{background:var(--gold);color:#171717}.secondary{background:#303038;color:#fff}.actions{margin-top:14px}.hint{color:var(--muted);font-size:12px;line-height:1.5}.preview{background:#222;padding:10px;border-radius:10px;text-align:center}.preview img{width:100%;max-width:420px;background:white}.pill{color:#8fe0a0;font-size:12px}@media(max-width:760px){.layout{grid-template-columns:1fr}body{padding:12px}}
+</style></head><body><div class="wrap">
+<header class="head"><h1>PW MUSIC</h1><div>PEMBUAT NOTA PEMESANAN</div><p class="hint">Nota final dibuat setelah konsultasi dan persetujuan harga dengan pelanggan.</p></header>
+<div class="layout"><section class="panel"><h2>Data Nota</h2>
+<label>Kode pesanan</label><input id="code" placeholder="PWM-20261214-001">
+<label>Tanggal</label><input id="date" type="date">
+<label>Nama pelanggan</label><input id="name" placeholder="Nama pelanggan">
+<label>Nomor WhatsApp pelanggan</label><input id="phone" placeholder="08xxxxxxxxxx">
+<label>Jenis layanan</label><select id="service"><option>Jasa Remix</option><option>Mixing Lagu</option><option>Mastering</option><option>Aransemen Musik</option><option>Jingle</option><option>Custom Project</option></select>
+<label>Judul lagu / detail pesanan</label><input id="detail" placeholder="Judul lagu / style / catatan">
+<label>Harga final (Rp)</label><input id="total" type="number" min="0" placeholder="300000">
+<label>Catatan konsultasi (opsional)</label><textarea id="note" rows="3" placeholder="Detail kesepakatan, deadline, revisi..."></textarea>
+<div class="actions"><button class="primary" id="make">Buat / Perbarui Nota</button></div>
+<p class="hint">DP dihitung 50% dari harga final. Sisa pembayaran adalah pelunasan 50%. Jangan mulai pengerjaan sebelum DP diterima dan diverifikasi admin.</p>
+</section>
+<section class="panel"><h2>Pratinjau Nota</h2><div class="preview"><img id="preview" alt="Pratinjau nota akan tampil di sini"></div>
+<div class="actions"><button class="primary" id="download" disabled>Unduh PNG</button><button class="secondary" id="share" disabled>Bagikan ke WhatsApp</button></div>
+<div class="actions"><button class="secondary" id="waAdmin" disabled>Kirim ringkasan ke WA Admin</button><button class="secondary" id="waClient" disabled>Kirim ringkasan ke WA Pelanggan</button></div>
+<p class="hint">WhatsApp tidak mengizinkan website melampirkan gambar secara otomatis lewat tautan biasa. Tombol Bagikan menggunakan fitur berbagi perangkat jika didukung; jika tidak, unduh PNG lalu lampirkan manual. Tombol WA membuka chat dengan ringkasan tagihan.</p><p class="pill">Admin PW MUSIC: 0895368416228</p></section></div></div>
+<script src="invoice.js"></script></body></html>
